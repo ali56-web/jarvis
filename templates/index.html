@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Jarvis</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+	<nav>
+		<button id="menu"><i class="fa-solid fa-list" ></i></button>
+		<p class="Overview" id="project">
+
+			<strong style="color: black; font-family: serif;">Project Overview </strong><br>
+			Jarvis is a personal AI assistant designed to interact with users through a simple and modern interface. It takes user queries, processes them using programmed logic and AI capabilities, and returns meaningful responses in real time. The project focuses on practical implementation of frontend design, backend logic, and user interaction rather than just theory.<br>
+			<br>
+			<strong >Ali-Hassan</strong>
+		</p>
+		
+		<h1>Jarvis</h1>
+	</nav>
+	<script type="text/javascript">
+		document.getElementById('menu').addEventListener('click', function() {
+    document.getElementById('project').classList.toggle('active');
+});
+		document.addEventListener('click', (e) => {
+    if (
+        !project.contains(e.target) &&
+        !menu.contains(e.target)
+    ) {
+        project.classList.remove('active');
+        menu.setAttribute('aria-expanded', 'false');
+    }
+});
+
+	</script>
+	<div class="reply-box">
+    
+        <div class="reply" style="display: none;">
+            <p></p>
+        </div>
+    
+        <h1>What's your query today!</h1>
+  
+</div>
+
+<form type="submit" action="query" method="post">
+	<div class="query">
+		<textarea type="text" name="message" placeholder="Ask question to Jarvis......." class="type"></textarea>
+		<button class="b1">
+			<i class="fa-solid fa-arrow-up"></i>
+		</button>
+	</div>
+</form>
+	
+	<footer >
+		<b>Designed and developed by Ali-Hassan</b>
+		<a href="https:/wa.me/+923361871851" style="color: #1c4631"><i class="fa-brands fa-whatsapp"></i></a>
+	</footer>
+</body>
+</html>
